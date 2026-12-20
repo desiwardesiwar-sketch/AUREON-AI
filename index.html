@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AUREON AI — Intelligence Engine</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#08090e;color:#f5f0df;
+ font-family:Arial,sans-serif;
+}
+header{
+ padding:25px 8%;display:flex;justify-content:space-between;
+ border-bottom:1px solid #29251b;
+}
+.logo{color:#d9b65b;font-size:24px;font-weight:bold;letter-spacing:4px}
+nav a{color:#aaa;text-decoration:none;margin-left:22px}
+.hero{text-align:center;padding:110px 20px 75px}
+.tag{color:#d9b65b;letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(42px,8vw,82px);margin:25px 0 15px}
+h1 span{color:#d9b65b}
+.hero p{color:#aaa;line-height:1.8;max-width:650px;margin:20px auto}
+button{
+ background:#d9b65b;color:#08090e;border:0;
+ padding:15px 28px;font-weight:bold;cursor:pointer;
+}
+section{max-width:900px;margin:35px auto;padding:25px}
+.panel{background:#11131b;border:1px solid #373020;padding:30px;border-radius:12px}
+textarea{
+ width:100%;min-height:120px;background:#090b12;
+ border:1px solid #38342b;color:white;padding:15px;
+ margin:15px 0;font-size:15px;
+}
+.result{color:#d9b65b;line-height:1.8;white-space:pre-wrap}
+footer{text-align:center;padding:45px;color:#777}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">AUREON AI</div>
+<nav><a href="#vision">Vision</a><a href="#engine">AI Engine</a></nav>
+</header>
+
+<div class="hero">
+<div class="tag">INTELLIGENCE ENGINE FOR THE FUTURE</div>
+<h1>Think Beyond <span>Limits.</span></h1>
+<p>Discover possibilities. Explore problems. Transform ambitious ideas into intelligent digital solutions.</p>
+<a href="#engine"><button>EXPLORE AUREON ONE</button></a>
+</div>
+
+<section id="vision">
+<div class="panel">
+<h2>Our Vision</h2>
+<p>AUREON AI is building a new generation of intelligent software designed to help people turn complex problems into practical opportunities.</p>
+</div>
+</section>
+
+<section id="engine">
+<div class="panel">
+<h2>AUREON ONE</h2>
+<p>Describe a problem. Receive an initial structured solution.</p>
+<textarea id="problem" placeholder="Describe a problem you want to solve..."></textarea>
+<button onclick="analyze()">ANALYZE MY IDEA</button>
+<div id="result" class="result"></div>
+</div>
+</section>
+
+<footer>© 2026 AUREON AI. BUILDING THE FUTURE.</footer>
+
+<script>
+function analyze(){
+ const problem=document.getElementById("problem").value.trim();
+ const result=document.getElementById("result");
+ if(!problem){
+ result.textContent="Please describe a problem first.";
+ return;
+ }
+ result.textContent=
+ "AUREON ONE — INITIAL ANALYSIS\n\n"+
+ "Problem: "+problem+
+ "\n\nNEXT STEPS\n"+
+ "1. Understand the people affected.\n"+
+ "2. Identify the root cause.\n"+
+ "3. Explore possible solutions.\n"+
+ "4. Define a small first experiment.\n\n"+
+ "Note: This is a basic local demonstration, not an AI-generated analysis.";
+}
+</script>
+</body>
+</html>
